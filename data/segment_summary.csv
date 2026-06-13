@@ -1,0 +1,9 @@
+Segment,Customers,Avg_Recency,Avg_Frequency,Total_Revenue,Avg_Revenue,Revenue_Share
+At Risk,759,83.96,3.3,955224.8,1258.53,10.7
+Cannot Lose Them,181,207.61,3.71,271316.2,1498.98,3.0
+Champion,490,7.43,15.51,4434743.73,9050.5,49.8
+Hibernating,307,85.18,1.0,145636.62,474.39,1.6
+Lost,1149,207.4,1.31,582792.6,507.22,6.5
+Loyal Customer,1033,22.64,5.22,2166631.42,2097.42,24.3
+New Customer,234,9.99,1.56,287674.57,1229.38,3.2
+Promising,185,34.08,1.0,67387.96,364.26,0.8
